@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VideoForge AI — Create Stunning Videos with AI in Minutes</title>
+    <meta name="description" content="Transform text into professional videos with AI. TikTok, Instagram, YouTube - export to 20+ formats. No editing skills required.">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: linear-gradient(135deg, #1a0a2e 0%, #16213e 50%, #0f3460 100%); color: #fff; min-height: 100vh; }
+        .container { max-width: 1100px; margin: 0 auto; padding: 60px 20px; text-align: center; }
+        .badge { background: linear-gradient(90deg, #e040fb, #7c4dff); padding: 8px 16px; border-radius: 20px; font-size: 13px; font-weight: 600; display: inline-block; margin-bottom: 24px; }
+        h1 { font-size: clamp(2.5rem, 6vw, 4rem); line-height: 1.1; margin-bottom: 24px; font-weight: 800; }
+        h1 .gradient { background: linear-gradient(90deg, #e040fb, #00e5ff); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .subheadline { font-size: 1.3rem; color: #b0b0c0; margin-bottom: 40px; max-width: 700px; margin-left: auto; margin-right: auto; line-height: 1.6; }
+        .cta-btn { display: inline-block; background: linear-gradient(90deg, #e040fb, #7c4dff); color: #fff; padding: 18px 40px; font-size: 1.1rem; font-weight: 700; border-radius: 8px; text-decoration: none; transition: transform 0.2s, box-shadow 0.2s; box-shadow: 0 4px 25px rgba(224, 64, 251, 0.4); margin: 10px; }
+        .cta-btn:hover { transform: translateY(-2px); box-shadow: 0 6px 35px rgba(224, 64, 251, 0.6); }
+        .cta-btn.secondary { background: transparent; border: 2px solid #7c4dff; box-shadow: none; }
+        .stats { display: flex; justify-content: center; gap: 60px; margin: 50px 0; flex-wrap: wrap; }
+        .stat { text-align: center; }
+        .stat-num { font-size: 2.5rem; font-weight: 800; background: linear-gradient(90deg, #e040fb, #00e5ff); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .stat-label { color: #888; font-size: 0.9rem; margin-top: 4px; }
+        .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; margin: 60px 0; text-align: left; }
+        .feature { background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); border-radius: 16px; padding: 28px; transition: border-color 0.2s; }
+        .feature:hover { border-color: #7c4dff; }
+        .feature-icon { font-size: 2rem; margin-bottom: 12px; }
+        .feature h3 { font-size: 1.15rem; margin-bottom: 10px; }
+        .feature p { color: #a0a0b0; line-height: 1.5; font-size: 0.95rem; }
+        .platforms { margin: 60px 0; }
+        .platforms h2 { font-size: 1.8rem; margin-bottom: 30px; }
+        .platform-grid { display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; }
+        .platform { background: rgba(255,255,255,0.08); padding: 16px 28px; border-radius: 12px; font-weight: 600; }
+        .pricing { margin: 80px 0; }
+        .pricing h2 { font-size: 2rem; margin-bottom: 40px; }
+        .price-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; }
+        .price-card { background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); border-radius: 20px; padding: 35px; transition: transform 0.2s; }
+        .price-card:hover { transform: translateY(-5px); }
+        .price-card.popular { border: 2px solid #e040fb; position: relative; }
+        .price-card.popular::before { content: "MOST POPULAR"; position: absolute; top: -14px; left: 50%; transform: translateX(-50%); background: linear-gradient(90deg, #e040fb, #7c4dff); padding: 6px 16px; border-radius: 20px; font-size: 11px; font-weight: 700; }
+        .price-card h4 { font-size: 1.2rem; margin-bottom: 8px; }
+        .price-card .price { font-size: 2.5rem; font-weight: 800; margin-bottom: 8px; }
+        .price-card .price span { font-size: 1rem; font-weight: 400; color: #a0a0b0; }
+        .price-card ul { list-style: none; margin: 24px 0; text-align: left; }
+        .price-card li { color: #b0b0c0; padding: 8px 0; font-size: 0.95rem; }
+        .price-card li::before { content: "✓ "; color: #00e5ff; font-weight: bold; }
+        .price-card .cta-btn { width: 100%; text-align: center; padding: 14px; }
+        footer { margin-top: 80px; color: #666; font-size: 0.9rem; }
+        footer a { color: #7c4dff; text-decoration: none; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="badge">🎬 AI-Powered Video Creation Platform</div>
+        <h1>Create Stunning Videos<br><span class="gradient">With AI in Minutes</span></h1>
+        <p class="subheadline">Transform your ideas into professional videos for TikTok, Instagram, YouTube and more. AI handles everything — images, voiceover, music, and editing.</p>
+        <a href="mailto:sales@bodywave.org?subject=VideoForge%20Early%20Access" class="cta-btn">Get Early Access →</a>
+        <a href="#pricing" class="cta-btn secondary">View Pricing</a>
+
+        <div class="stats">
+            <div class="stat"><div class="stat-num">20+</div><div class="stat-label">Export Formats</div></div>
+            <div class="stat"><div class="stat-num">19</div><div class="stat-label">AI Voices</div></div>
+            <div class="stat"><div class="stat-num">10</div><div class="stat-label">Video Templates</div></div>
+            <div class="stat"><div class="stat-num">4K</div><div class="stat-label">Max Resolution</div></div>
+        </div>
+
+        <div class="features">
+            <div class="feature">
+                <div class="feature-icon">🎨</div>
+                <h3>AI Image Generation</h3>
+                <p>Powered by Google Gemini. Describe your scene and watch it come to life with stunning, custom visuals.</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">🎤</div>
+                <h3>AI Voiceover (19 Voices)</h3>
+                <p>Professional text-to-speech with Edge TTS, OpenAI, and ElevenLabs. Male, female, multiple accents.</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">🎵</div>
+                <h3>Background Music</h3>
+                <p>Built-in royalty-free music library. Filter by mood or genre. Auto-fade and volume control.</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">📱</div>
+                <h3>20+ Social Presets</h3>
+                <p>One-click export for TikTok, Instagram Reels, YouTube Shorts, Twitter, LinkedIn, and more.</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">✨</div>
+                <h3>Transitions & Effects</h3>
+                <p>5 transition types, 5 text animations, Ken Burns effects. Professional polish without the learning curve.</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">⚡</div>
+                <h3>Batch Processing</h3>
+                <p>Create multiple videos at once. Priority queue, parallel rendering, progress tracking.</p>
+            </div>
+        </div>
+
+        <div class="platforms">
+            <h2>Export to Every Platform</h2>
+            <div class="platform-grid">
+                <div class="platform">📱 TikTok</div>
+                <div class="platform">📸 Instagram</div>
+                <div class="platform">▶️ YouTube</div>
+                <div class="platform">🐦 Twitter/X</div>
+                <div class="platform">💼 LinkedIn</div>
+                <div class="platform">👻 Snapchat</div>
+                <div class="platform">📌 Pinterest</div>
+                <div class="platform">📘 Facebook</div>
+            </div>
+        </div>
+
+        <div class="pricing" id="pricing">
+            <h2>Simple, Transparent Pricing</h2>
+            <div class="price-grid">
+                <div class="price-card">
+                    <h4>Starter</h4>
+                    <div class="price">$49<span>/mo</span></div>
+                    <ul>
+                        <li>30 videos/month</li>
+                        <li>1080p quality</li>
+                        <li>All 19 AI voices</li>
+                        <li>Basic templates</li>
+                        <li>Email support</li>
+                    </ul>
+                    <a href="mailto:sales@bodywave.org?subject=VideoForge%20Starter" class="cta-btn">Start Free Trial</a>
+                </div>
+                <div class="price-card popular">
+                    <h4>Creator</h4>
+                    <div class="price">$99<span>/mo</span></div>
+                    <ul>
+                        <li>100 videos/month</li>
+                        <li>4K quality</li>
+                        <li>All voices + ElevenLabs</li>
+                        <li>All templates</li>
+                        <li>Batch processing</li>
+                        <li>Priority support</li>
+                    </ul>
+                    <a href="mailto:sales@bodywave.org?subject=VideoForge%20Creator" class="cta-btn">Start Free Trial</a>
+                </div>
+                <div class="price-card">
+                    <h4>Agency</h4>
+                    <div class="price">$249<span>/mo</span></div>
+                    <ul>
+                        <li>Unlimited videos</li>
+                        <li>4K quality</li>
+                        <li>White-label option</li>
+                        <li>API access</li>
+                        <li>Custom templates</li>
+                        <li>Dedicated support</li>
+                    </ul>
+                    <a href="mailto:sales@bodywave.org?subject=VideoForge%20Agency" class="cta-btn">Contact Sales</a>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <p>Built by <a href="https://bodywave.org">BODYWAVE LLC</a> • Wyoming, USA</p>
+            <p style="margin-top:8px;">Questions? <a href="mailto:sales@bodywave.org">sales@bodywave.org</a></p>
+        </footer>
+    </div>
+</body>
+</html>
